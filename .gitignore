@@ -1,0 +1,37 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Editor and local environment files
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.pid
+*.out
+*.err
+
+# Shell/script local artifacts
+*.bak
+*.orig
+*.rej
+
+# Swift local build artifacts
+.build/
+DerivedData/
+*.dSYM/
+select_region
+
+# Project runtime artifacts should live outside the repo, but ignore if copied here
+RaycastRecordings/
+raycast-recorder/
